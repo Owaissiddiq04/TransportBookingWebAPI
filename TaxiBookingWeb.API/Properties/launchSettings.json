@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "TaxiBookingWeb.API": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "http://192.168.0.197:57652"
+    }
+  }
+}

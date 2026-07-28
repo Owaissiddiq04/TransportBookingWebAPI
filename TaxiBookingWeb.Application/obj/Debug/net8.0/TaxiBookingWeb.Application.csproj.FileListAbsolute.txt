@@ -1,0 +1,15 @@
+D:\owais\TaxiBookingWeb_1\TaxiBookingWeb\Backend\TaxiBookingWeb.Application\bin\Debug\net8.0\TaxiBookingWeb.Application.deps.json
+D:\owais\TaxiBookingWeb_1\TaxiBookingWeb\Backend\TaxiBookingWeb.Application\bin\Debug\net8.0\TaxiBookingWeb.Application.dll
+D:\owais\TaxiBookingWeb_1\TaxiBookingWeb\Backend\TaxiBookingWeb.Application\bin\Debug\net8.0\TaxiBookingWeb.Application.pdb
+D:\owais\TaxiBookingWeb_1\TaxiBookingWeb\Backend\TaxiBookingWeb.Application\bin\Debug\net8.0\TaxiBookingWeb.Domain.dll
+D:\owais\TaxiBookingWeb_1\TaxiBookingWeb\Backend\TaxiBookingWeb.Application\bin\Debug\net8.0\TaxiBookingWeb.Domain.pdb
+D:\owais\TaxiBookingWeb_1\TaxiBookingWeb\Backend\TaxiBookingWeb.Application\obj\Debug\net8.0\TaxiBookingWeb.Application.csproj.AssemblyReference.cache
+D:\owais\TaxiBookingWeb_1\TaxiBookingWeb\Backend\TaxiBookingWeb.Application\obj\Debug\net8.0\TaxiBookingWeb.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\owais\TaxiBookingWeb_1\TaxiBookingWeb\Backend\TaxiBookingWeb.Application\obj\Debug\net8.0\TaxiBookingWeb.Application.AssemblyInfoInputs.cache
+D:\owais\TaxiBookingWeb_1\TaxiBookingWeb\Backend\TaxiBookingWeb.Application\obj\Debug\net8.0\TaxiBookingWeb.Application.AssemblyInfo.cs
+D:\owais\TaxiBookingWeb_1\TaxiBookingWeb\Backend\TaxiBookingWeb.Application\obj\Debug\net8.0\TaxiBookingWeb.Application.csproj.CoreCompileInputs.cache
+D:\owais\TaxiBookingWeb_1\TaxiBookingWeb\Backend\TaxiBookingWeb.Application\obj\Debug\net8.0\TaxiBook.0865C7D5.Up2Date
+D:\owais\TaxiBookingWeb_1\TaxiBookingWeb\Backend\TaxiBookingWeb.Application\obj\Debug\net8.0\TaxiBookingWeb.Application.dll
+D:\owais\TaxiBookingWeb_1\TaxiBookingWeb\Backend\TaxiBookingWeb.Application\obj\Debug\net8.0\refint\TaxiBookingWeb.Application.dll
+D:\owais\TaxiBookingWeb_1\TaxiBookingWeb\Backend\TaxiBookingWeb.Application\obj\Debug\net8.0\TaxiBookingWeb.Application.pdb
+D:\owais\TaxiBookingWeb_1\TaxiBookingWeb\Backend\TaxiBookingWeb.Application\obj\Debug\net8.0\ref\TaxiBookingWeb.Application.dll

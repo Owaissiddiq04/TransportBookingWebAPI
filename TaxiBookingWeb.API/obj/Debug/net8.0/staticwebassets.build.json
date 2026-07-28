@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "smODlEl+3vQAia0Z1Gp+CtzbBGRaxA6H7LuLhULi/WM=",
+  "Source": "TaxiBookingWeb.API",
+  "BasePath": "_content/TaxiBookingWeb.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

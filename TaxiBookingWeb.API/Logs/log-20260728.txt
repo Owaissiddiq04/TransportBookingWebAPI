@@ -1,0 +1,2 @@
+2026-07-28 12:12:16.173 +04:00 [WRN] The WebRootPath was not found: D:\owais\TaxiBookingWeb_1\TaxiBookingWeb\Backend\TaxiBookingWeb.API\wwwroot. Static files may be unavailable.
+2026-07-28 12:12:16.537 +04:00 [WRN] Failed to determine the https port for redirect.
